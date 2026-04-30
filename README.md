@@ -1,4 +1,9 @@
 ## Hi there 👋
+https://london33.codeberg.page/
+
+Hello, my username is GTATom and I'm a future engineer/programmer on Computer Science.
+Visit us, at: https://discord.gg/EaqR9xDDrF
+
 
 <!--
 **MatiasMontanna/MatiasMontanna** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
